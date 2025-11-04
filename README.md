@@ -151,8 +151,8 @@ Cuerpo de la solicitud (JSON):
     "email": "johan@example.com
     "
     },
-"token": "2|sometokenexample..."
-}
+    "token": "2|sometokenexample..."
+    }
 
 ==Inicio de sesión
 Método: POST
