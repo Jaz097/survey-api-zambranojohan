@@ -135,22 +135,22 @@ A continuación se presentan ejemplos de los principales endpoints de la API Sur
 Método: POST
 Ruta: /api/register
 Cuerpo de la solicitud (JSON):
-{
-"name": "Johan Zambrano",
-"email": "johan@example.com
-",
-"password": "12345678",
-"password_confirmation": "12345678"
-}
-Respuesta esperada (201 Created):
-{
-"message": "Usuario Registrado",
-"user": {
-"id": 1,
-"name": "Johan Zambrano",
-"email": "johan@example.com
-"
-},
+    {
+    "name": "Johan Zambrano",
+    "email": "johan@example.com
+    ",
+    "password": "12345678",
+    "password_confirmation": "12345678"
+    }
+    Respuesta esperada (201 Created):
+    {
+    "message": "Usuario Registrado",
+    "user": {
+    "id": 1,
+    "name": "Johan Zambrano",
+    "email": "johan@example.com
+    "
+    },
 "token": "2|sometokenexample..."
 }
 
